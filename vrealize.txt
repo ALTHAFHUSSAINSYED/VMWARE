@@ -1,0 +1,45 @@
+VRealize suite :- A cloud management platform that helps quickly deliver 
+infrastructure and applications on VSphere and other hypervisors
+it provides continues delivery service
+
+automation - it manages multiple vm's and manages multiple 
+vendors in a cloud it is known as cloud management platform
+
+VRA :- it is all vmware prouducts to unite and make a automated cloud platform
+
+sddc : - software defined data centre is a modern way of IT data center
+where all components are in form of software it means we can 
+control and manage and automated by software
+
+it has a plolicy based management and automation it means 
+which shifts the managemnet from process to policies
+has a policy that we have in automation in cloud platform
+
+logical design of a data center have server virtualization and 
+network virtualization and storage virtualization
+
+
+Deployment
+
+ :- PROCESS OF CONFIGURING AND UPDATINg AND ENABLING ONE
+APPLICATION OR SUITE OF APPLICATIONS THAT MAKES A SOFTWARE SYSTEM
+AVAILABLE FOR USER..
+
+CONFIGUING :-
+to arrange or organize. computing to set up
+(a piece of hardware or software) as required.
+
+PROVISIONING :- 
+
+Provisioning is the process of setting up IT infrastructure.
+ It can also refer to the steps required to manage access to data and resources,
+ and make them available to users and systems.
+ Provisioning is not the same thing as configuration,
+ but they are both steps in the deployment process.
+
+INTEGRATION :-
+
+Software integration is the process of bringing together 
+various types of software sub-systems
+so that they create a unified single system.
+

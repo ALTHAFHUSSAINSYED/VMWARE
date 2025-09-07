@@ -1,0 +1,35 @@
+*SAN Switch is a hardware which have FC ports ..!
+*Host(servers) and storages devices are connected to it..! 
+*one san switch is connected to the other san switches is called fabric 
+*these are connected in core -edge topology
+*here in this topology one san switch is core and all other are edge switches 
+*popular vendors are Brocade and Cisco
+Types of ports are :
+
+*F_Port :- This is called as fabric port.This port is configured in SAN switch .
+           This port connetcs to N_port via fiber cable.
+
+*N_Port :- This is called as node port Which represents a target or host port.
+           N_port are connected to F port in SAN network.
+
+*E_port :- This is called an expansion port . A port is which is desinated an E_port 
+            connects to the E_port of another Switch Link
+
+*G_Port :-This is a generic port that can operate as either an E_port or an F_port
+
+What is Zoning ..?
+ANS :- So the basic concept of Zoning  is to allocate storage from storagesystem 
+to sevrers
+if we perform Zoning between Servers and storage systems
+the server will be able to access the storage  from the storage system through zoning
+Second benifit from zoning it provides a dedicated path for accessing the storage system from
+servers or hosts.. it is helpful in maintaining security
+there are mutliple devices are connected to the same  fabric network and switch so there maybe a
+secured path or dedicated path b/w the storage to servers and it will not overlap with any other
+traffic which flows b/w the servers and storage systems ..!
+With the help of Zoning also we able to allocate storage to single server from multiple storage 
+systems and also we can allocate  storage from multiple servers from a single storage system 
+
+ALIAs :- Human Readable name of WWPN ..
+Zone - Group of ALIAS member
+Active Zone Configuration :- Group of Zones in active state 

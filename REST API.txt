@@ -1,0 +1,36 @@
+REST API :- Whenever client or customer sends a request to th server
+REST API Creates a Object in tHE SERVER and returns the value
+of the object to the client...
+
+Whenever Client Send Request to the Server ,Client get resopnse
+in the form jason(JavaScript object notation text) and XML(extensible 
+markup language)...
+
+client didn't get response in the form of HTML PAGE...
+
+IN REST API There are two methods such as "CRUD" AND "HTTP" 
+
+## "CRUD" have four operations such as :-
+
+1). create :- WE CAN CREATE SOMETHINg in the server by using create 
+method
+
+2). READ   :- we can read something from the server by using read
+method
+ 
+3). UPDATE :-we can update some data directly in the server by 
+using update method from the app
+ 
+4). DELETE :-we can delete some data in the server directly by 
+using delete method from the app (or) device....
+
+ALL these CRUD methods are used to interact and perform operations 
+in server....
+
+## "HTTP" have four operations such as :-
+
+1). POST   :- it is same as creat operation in CRUD
+2). GET    :- it is same as read operation in CRUD
+3). PUT    :- it is same as update operation in CRUD	
+4). DELETE :- it is same as delete operation in CRUD
+

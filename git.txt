@@ -1,0 +1,53 @@
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ mkdir javafiles
+
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ ls -lrt
+drwxr-xr-x 1 EAD+@IN 4096  0 Oct  4 16:09  javafiles/
+
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ cd javafiles
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles 
+$ ls -lrt
+ total -0 
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles 
+$ git clone https://github.com/ALTHAFHUSSAINSYED/NEW-JAV.git
+Cloning into 'NEW-JAV'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0
+Receiving objects: 100% (3/3), done.
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles 
+$ ls -lrt
+total 0
+drwxr-xr-x 1 EAD+ahussainsyed 4096 0 Oct  4 17:17 NEW-JAV/
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles 
+$ cd NEW-JAV
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles/NEW-JAV (main)
+$ ls -lrt
+total 1
+-rw-r--r-- 1 EAD+ahussainsyed 4096 183 Oct  4 17:17 Jaav.java
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles/NEW-JAV (main)
+$ cat jaav.java
+class Jaav {
+public static void main (String[]args) {
+int a =10,b =20;
+int c = a*b;
+System.out.println("Value of c is : " + c);
+System.out.println("WELCOME TO GITHUB");
+  }
+}
+
+EAD+@IN-8YGFZH3 MINGW64 ~/javafiles/NEW-JAV (main)
+$ java jaav.java
+Value of c is : 200
+WELCOME TO GITHUB
+
+

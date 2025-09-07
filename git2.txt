@@ -1,0 +1,59 @@
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ ls -lrt
+total 1
+drwxr-xr-x 1 EAD+ahussainsyed 4096  0 Oct  4 17:56  js/
+
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ cd js
+
+EAD+@IN-8YGFZH3 MINGW64 ~/js
+$ ls -lrt
+total 1
+-rw-r--r-- 1 EAD+ahussainsyed 4096 157 Oct  4 17:56 Repository1.java
+
+EAD+@IN-8YGFZH3 MINGW64 ~ /js
+$ git status
+UNSTAGED STAGE
+::js/Repository.java (IN RED COLOUR)
+
+EAD+@IN-8YGFZH3 MINGW64 ~/js 
+$ git add Repository1.java
+
+EAD+@IN-8YGFZH3 MINGW64 ~/js 
+$ git status
+STAGED STAGE
+::new file:Repository1.java (IN GREEN COLOUR)
+
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ git commit -m "-M INDICATES to write DESCRIPTION OF FILE"
+
+EAD+@IN-8YGFZH3 MINGW64 ~
+$ git log
+commit e9f8b666aa8c2332e6e9265db5dfa399d301c268 
+Author: ALTHAFHUSSAIN <allualthaf42@gmail.com>
+Date:   Tue Oct 4 18:26:32 2022 +0530
+
+      -M INDICATES to write DESCRIPTION OF FILE
+
+EAD+@IN-8YGFZH3 MINGW64 ~
+$ git remote add origin  https://github.com/ALTHAFHUSSAINSYED/df.git
+
+EAD+@IN-8YGFZH3 MINGW64 ~ 
+$ git push -u origin master
+remote: Resolving deltas: 100% (10/10), done.
+To https://github.com/ALTHAFHUSSAINSYED/df.git
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
